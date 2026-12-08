@@ -1,54 +1,30 @@
-# Poděbradská radiotelegrafická stanice
+# Rádiovky Poděbrady — 1923
 
-Responzivní historická webová stránka o radiotelegrafické stanici v Poděbradech z 20. let 20. století.
+Jednostránkový moderní web o poděbradské radiotelegrafické stanici podle článku
+z časopisu *Radioamatér* (č. 15, ročník 1, 1923).
 
-## Obsah
+**Web:** https://lotshaus.github.io/radiostanice-pdy/
 
-Stránka představuje:
+## Obsah stránky
 
-- historii výstavby stanice v poděbradských mokřinách,
-- hlavní technické parametry,
-- stavbu 150metrových anténních stožárů,
-- vysílače Bethenod–Latour s výkonem až 100 kW,
-- ochranu hlavní budovy proti povodním,
-- dobové ovládací a vysílací sály,
-- historický text doplněný o odkazy na původní zdroje.
+- historie stavby stanice v poděbradských mokřinách,
+- technické parametry a čísla (150 m stožáry, výkon vysílačů),
+- vysílače a spojení,
+- odkazy na původní zdroje.
+
+## Technologie
+
+- jediný soubor `index.html` (HTML, CSS, čisté JS),
+- Tailwind CSS přes CDN,
+- tmavý vzhled, glassmorphism, Bento grid, responzivní pro mobil i počítač,
+- animace s ohledem na `prefers-reduced-motion`.
 
 ## Nasazení
 
-Stránka je určena pro nasazení přes GitHub Pages. Po zapnutí GitHub Pages pro větev
-`main` se web automaticky publikuje z kořenové složky repozitáře.
+GitHub Pages z větve `main`, kořenová složka. Stačí upravit `index.html`
+a pushnout.
 
-Web je hostovaný na adrese:
+## Zdroj
 
-**https://lotshaus.github.io/radiostanice-pdy/**
-
-Nasazení probíhá automaticky pomocí GitHub Pages po aktualizaci větve `main`.
-
-## Struktura projektu
-
-| Soubor | Popis |
-| --- | --- |
-| `index.html` | Kompletní stránka včetně CSS stylů v hlavičce |
-| `budova.jpg` | Hlavní budova radiostanice |
-| `stavba.jpg` | Stavba anténních stožárů |
-| `vysilac.jpg` | Interiér vysílacího sálu |
-| `ovladani.jpg` | Ovládací panely a měřicí přístroje |
-
-## Vzhled a technologie
-
-- moderní tmavý režim s retro vizuálními prvky,
-- zlaté a oranžové akcenty,
-- texturované boxy ve stylu zažloutlého papíru,
-- CSS proměnné definované v `:root`,
-- responzivní grid pro počítače, tablety i mobilní telefony,
-- sémantické HTML prvky a alternativní texty obrázků.
-
-## Historické zdroje
-
-Historická sekce vychází z dobového textu **„Stavba radiotelegrafické stanice v Lázních Poděbradech“**.
-
-- [Originální článek o radiostanici v Poděbradech](https://ok1frd.kd.cz/Podebrady.htm)
-- [Zrcadlo zdroje na hornictvi.info](https://www.hornictvi.info/)
-
-Historický obsah na stránce je zkrácený a jazykově upravený pro současné webové použití. Struktura stránky, popisky a současné webové zpracování byly vytvořeny s pomocí AI.
+Text vychází z dobového článku z roku 1923, zkráceného a upraveného pro web.
+Zpracování vzniklo s pomocí AI.
